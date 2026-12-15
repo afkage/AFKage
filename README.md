@@ -63,6 +63,7 @@ Set up a To-Do list, press **Run** and go do something else. It farms Emergency 
 - Pills and pearls are used only when you turn them on, and never above your caps.
 - Pills always go before pearls.
 - If it doesn't know a stage's cost, it tries. If the game says there isn't enough stamina, it taps **No** and waits.
+- Turn on **Take breaks** and, with nothing else to play, it closes the game until stamina is full instead. See [Take breaks](#take-breaks).
 
 ### Phantom Castle
 
@@ -244,6 +245,19 @@ How it works:
 - A lost fight still earns points, so it keeps fighting until the stamina is gone, however many are lost.
 - If the event has ended, Phantom Castle is off until you press **Run** again. The rest of the list carries on.
 - The panel shows about how much stamina there is and when the next visit is due. The first visit after you press **Run** checks it in the game.
+
+### Take breaks
+
+The **Take breaks** switch is on the right side of the To-Do tab, under Phantom Castle. It's off until you turn it on.
+
+With it on, when stamina runs out and there's nothing else to play, AFKage takes a break instead of waiting in the game:
+
+- "Nothing else to play" means pills and pearls can't help (off, or at their caps), and Phantom Castle is off or has no stamina.
+- It closes the game from the main screen and waits until stamina is full. With Phantom Castle on, it also waits until Phantom Castle's stamina is full.
+- Then it opens the game again, steps through to the main screen and carries on with the list.
+- The To-Do tab shows **On a break** with a countdown.
+- It takes one break per wait, and skips a break under 10 minutes.
+- If you press **Stop** during a break, it opens the game again first.
 
 ### Pill and pearl caps
 
