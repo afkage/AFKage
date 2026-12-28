@@ -238,8 +238,8 @@ The **Phantom Castle** panel is on the right side of the To-Do tab, under the pi
 
 How it works:
 
-- Phantom Castle stamina comes back 1 every 30 minutes, up to 5. AFKage works out how much has built up, and between runs, once it's about 3, it pauses the list and goes there. A Ninja Rank up refills it to 5, so it goes after that run too. While the list waits for stamina or for a task to open, it goes with even 1, so there's always something to do.
-- It fights until the game says there's no stamina left, then taps **No**, or **Yes** for a pearl when you allowed one. Then it goes back to the list.
+- Phantom Castle stamina comes back 1 every 30 minutes, up to 10. AFKage works out how much has built up, and between runs, once it's about 3, it pauses the list and goes there. A Ninja Rank up fills it, so it goes after that run too. While the list waits for stamina or for a task to open, it goes with even 1, so there's always something to do.
+- It fights until the game says there's no stamina left, then taps **No**, or **Yes** for a pearl when you allowed one (a pearl refills it to 5). Then it goes back to the list.
 - Each fight is against the opponent with the most Points. If they're tied, it picks one at random.
 - Auto is off at the start of every Phantom Castle fight, so AFKage turns it on, then turns Ninjutsu on and Secret Techniques off.
 - A lost fight still earns points, so it keeps fighting until the stamina is gone, however many are lost.
